@@ -1,5 +1,8 @@
 BinDeps.jl
 
+```
+λ ~/.julia/v0.6/METADATA metadata-v2 $ find . -name 'requires' -exec grep -Hn 'BinDeps' {} \;
+```
 
 
 v0.3.22
