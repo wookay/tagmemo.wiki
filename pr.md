@@ -1,10 +1,12 @@
 # waiting
+ - conda install withenv https://github.com/Luthaf/Conda.jl/pull/41
 
 # merged
-- Fixed bytestring as conditionally https://github.com/JuliaLang/ZMQ.jl/pull/109
-
 
 # merged before
+- Patch for test: fix bytestring deprecation https://github.com/JuliaLang/ZMQ.jl/pull/112
+- Fixed bytestring as conditionally https://github.com/JuliaLang/ZMQ.jl/pull/109
+
 - Add tests for date parsing (#10817) https://github.com/JuliaLang/julia/pull/17836
 - Compat deprecated OS_NAME, OS related macros https://github.com/Luthaf/Conda.jl/pull/38
 - Compat deprecated utf8 https://github.com/mbauman/Sparklines.jl/pull/4
