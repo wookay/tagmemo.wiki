@@ -1,4 +1,5 @@
 # waiting
+ - added a test for hello https://github.com/malmaud/TensorFlow.jl/pull/5
  - Remove Random.RNG from exports https://github.com/JuliaLang/julia/pull/18023
  - conda install withenv https://github.com/Luthaf/Conda.jl/pull/41
 
