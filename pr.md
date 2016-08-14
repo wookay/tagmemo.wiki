@@ -1,7 +1,9 @@
 # waiting
+ - Remove Random.RNG from exports https://github.com/JuliaLang/julia/pull/18023
  - conda install withenv https://github.com/Luthaf/Conda.jl/pull/41
 
 # merged
+ - Tag Millboard v0.1.0  https://github.com/JuliaLang/METADATA.jl/pull/5960
 
 # merged before
 - Patch for test: fix bytestring deprecation https://github.com/JuliaLang/ZMQ.jl/pull/112
