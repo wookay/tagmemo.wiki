@@ -1,9 +1,9 @@
 # waiting
- - added a test for hello https://github.com/malmaud/TensorFlow.jl/pull/5
  - Remove Random.RNG from exports https://github.com/JuliaLang/julia/pull/18023
  - conda install withenv https://github.com/Luthaf/Conda.jl/pull/41
 
 # merged
+ - added a test for hello https://github.com/malmaud/TensorFlow.jl/pull/5
  - Tag Millboard v0.1.0  https://github.com/JuliaLang/METADATA.jl/pull/5960
 
 # merged before
