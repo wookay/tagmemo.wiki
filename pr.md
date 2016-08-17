@@ -2,6 +2,8 @@
  - conda install withenv https://github.com/Luthaf/Conda.jl/pull/41
 
 # merged
+*
+ - WIP added test, compat for writemime, dict comprehension https://github.com/JuliaLang/Interact.jl/pull/100
 
 # merged before
 *
