@@ -1,7 +1,8 @@
 # Bukdu 🌌
 
-Bukdu is a web development framework for Julia.
-It's influenced by Phoenix framework (http://www.phoenixframework.org).
+Bukdu is a web development framework for Julia (http://julialang.org).
+
+It's influenced by Phoenix framework (http://phoenixframework.org).
 
 ```julia
 importall Bukdu
